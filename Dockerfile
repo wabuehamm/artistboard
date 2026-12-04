@@ -1,7 +1,7 @@
 FROM python:3-alpine
 
 RUN adduser -D -u 1000 app && mkdir /app && chown app /app
-RUN apk add gcc python3-dev musl-dev g++ glib pango
+RUN apk add gcc python3-dev musl-dev g++ glib pango zlib-dev jpeg-dev
 
 WORKDIR /app
 USER 1000
