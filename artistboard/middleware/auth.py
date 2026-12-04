@@ -12,6 +12,7 @@ class AuthMiddleware:
             request.user.is_authenticated
             or request.path.startswith("/login")
             or request.path.startswith("/api")
+            or request.path.startswith("/media")
         ):
             return self.get_response(request)
         else:
